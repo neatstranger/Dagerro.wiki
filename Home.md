@@ -26,7 +26,9 @@ Pretty much finished, waiting on the first run of  PCB's.
 
 ### Main Brains
 - Raspberry Pi, controlled via built in VNC software.
-- Arducam PiVariety IMX462 Camera 
+- Arducam PiVariety IMX462 Camera
+- SVBony SV105 Camera For AutoGuiding
+
 
 
 
